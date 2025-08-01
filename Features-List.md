@@ -8,12 +8,12 @@ Profile
 # Logging
 Search songs/ albums (Spotify API)
 
-Log Songs and Albums
+Log Songs and Albums (record)
 
 Add short review, rating and reaction meme or gif
 
-# Lists
-Create lists (playlists)
+# Lists 
+Create lists (Mixes)
 
 Add title + Description
 
@@ -26,7 +26,7 @@ Like reviews and lists
 
 Follow/ unfollow other users
 
-(bonus) reactions 
+Reactions 
 
 
 
