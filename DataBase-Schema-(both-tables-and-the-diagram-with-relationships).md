@@ -1,3 +1,5 @@
+
+<img width="1099" height="712" alt="SongScribed (1)" src="https://github.com/user-attachments/assets/40c697f9-63f0-49cf-974f-6e2fab883e46" />
 ### `Users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
