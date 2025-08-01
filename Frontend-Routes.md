@@ -27,7 +27,7 @@ This page displays a form where a logged-in user can log/ record a new album or 
 
 ## /records/:id
 `Record detail page`
-This page displays an individual Record with its full review details. Logged-in users can react to it. If the logged-in user owns the Record, they can edit or delete it.
+this page displays an individual Record with its full review details. Logged-in users can react to it. If the logged-in user owns the Record, they can edit or delete it.
 * GET /records/:id
 * DELETE /records/:id
 * PATCH /records/:id
