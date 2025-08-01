@@ -52,6 +52,6 @@ This page displays the details of a song list/ mix, like the name, description a
 * GET /mixes/:id
 * PATCH /mixes/:id
 * DELETE /mixes/:id
-* POST /mixes/:id/records
-* DELETE /mixes/:id/records/:recordId
+* POST /mixes/:id/song
+* DELETE /mixes/:id/records/:songid
 
