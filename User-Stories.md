@@ -1,15 +1,26 @@
 # User Stories
 
 # Reviews
-###Create 
+
+### Create 
 * As a logged in user, I am able to search a song/ album and post a review for it. 
 
 ### View
 * I am able to view recently added reviews whether I am logged in or out
+
 ### Update
 * As a logged in user I am able to click an Edit button and update my previously posted review
+
 ### Delete
 * AS a logged in user I am able to delete my reviews
+
+***
+
+* PATCH /reviews/:id
+* GET /reviews/:id
+* DELETE /reviews/:id
+* POST /reviews
+
 
 # Mixes
 ### Create 
@@ -21,17 +32,32 @@
 ### Delete
 * Logged in users are able to delete a mix created by them
 
+***
+* GET /mixes/:id
+* PATCH /mixes/:id
+* DELETE /mixes/:id
+* POST /mixes
+
+
 # Reactions
 ### Add
 * Logged in users are able to add reaction to reviews posted by other users
 ### Delete
 * Logged in users are able to remove a reaction they previously posted to another users review
 
+***
+* POST /reviews/:id/reactions
+* DELETE /reviews/:id/reactions
+
 # Followers
 ### Following
 * Logged in are able to follow other users
 ### Unfollowing
 * Logged in users are able to unfollow users they previously followed
+
+***
+* POST /follows:id
+* DELETE /follows/:id
 
 ## Users
 
