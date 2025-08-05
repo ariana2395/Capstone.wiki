@@ -11,7 +11,7 @@
 | updated_at      | datetime  |                           |
 
 
-`### Songs`
+### `Songs`
 | column name | data type | details                             |
 |-------------|-----------|-------------------------------------|
 | id          | integer   | not null, primary key               |
@@ -22,7 +22,7 @@
 | created_at  | datetime  |                                     |
 | updated_at  | datetime  |                                     |
 
-`### Reviews`
+### `Reviews`
 | column name | data type | details                             |
 |-------------|-----------|-------------------------------------|
 | id          | integer   | not null, primary key               |
@@ -38,7 +38,7 @@
 
 
 
-`### Mixes`
+### `Mixes`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -53,7 +53,7 @@
 `* song_id references songs table`
 
 
-`### Follows`
+### `Follows`
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | id           | integer   | not null, primary key     |
@@ -66,7 +66,7 @@
 
 `* followed_id references users table`
 
-`### Reactions`
+### `Reactions`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
