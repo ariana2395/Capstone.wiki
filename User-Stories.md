@@ -2,7 +2,8 @@
 
 # Reviews
 ###Create 
-* As a logged in user, I am able to search a song/ album and post a review for it.
+* As a logged in user, I am able to search a song/ album and post a review for it. 
+
 ### View
 * I am able to view recently added reviews whether I am logged in or out
 ### Update
