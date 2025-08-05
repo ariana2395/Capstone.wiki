@@ -1,5 +1,37 @@
 # User Stories
 
+# Reviews
+###Create 
+* As a logged in user, I am able to search a song/ album and post a review for it.
+### View
+* I am able to view recently added reviews whether I am logged in or out
+### Update
+* As a logged in user I am able to click an Edit button and update my previously posted review
+### Delete
+* AS a logged in user I am able to delete my reviews
+
+# Mixes
+### Create 
+* As a logged in user, I am able to create a new "mix"/ playlist 
+### View
+* You should be able to view user created mixes regardless of being logged in or out
+### Update
+* As a logged in user I am able to click an edit button and make changes to mixes I created
+### Delete
+* Logged in users are able to delete a mix created by them
+
+# Reactions
+### Add
+* Logged in users are able to add reaction to reviews posted by other users
+### Delete
+* Logged in users are able to remove a reaction they previously posted to another users review
+
+# Followers
+### Following
+* Logged in are able to follow other users
+### Unfollowing
+* Logged in users are able to unfollow users they previously followed
+
 ## Users
 
 ### Sign Up
@@ -38,23 +70,3 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-# Reviews
-###Create 
-* As a logged in user, 
-### Review
-### Update
-### Delete
-
-# Mixes
-### Create 
-### Review
-### Update
-### Delete
-
-# Reactions
-### Add
-### Delete
-
-# Followers
-### Following
-### Unfollowing
