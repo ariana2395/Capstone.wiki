@@ -5,12 +5,12 @@ Auth
 Profile
 * Edit Profile , Avatar, Bio, Favorite Artist/Genre
 
-# Logging
+# Reviews
 Search songs/ albums (Spotify API)
 
-Log Songs and Albums (record)
+Reviews Songs and Albums 
 
-Add short review, rating and reaction meme or gif
+Add short review, rating and reaction meme or gif (maybe)
 
 # Lists 
 Create lists (Mixes)
@@ -21,7 +21,7 @@ Show lists on profile
 
 Browse created lists
 
-# Social?
+# Social
 Like reviews and lists
 
 Follow/ unfollow other users
