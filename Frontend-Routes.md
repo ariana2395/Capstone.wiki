@@ -12,27 +12,27 @@ displays sign up form
 * POST /signup
 
 ## /
-This page displays the ten most recent Records (album or song logs). If the logged-in user owns the Record, they can edit or delete it
+This page displays the ten most recent Reviews (album or song logs). If the logged-in user owns the Review, they can edit or delete it
 
 * GET /
-* POST /records/:id/reactions
-* DELETE /records/:id/reactions
-* POST /records/:id/reposts
-* DELETE /records/:id/reposts
+* POST /reviews/:id/reactions
+* DELETE /reviews/:id/reactions
+* POST /reviews/:id/reposts
+* DELETE /reviews/:id/reposts
 
-## /records/new
+## /reviews/new
 `New Record page`
-This page displays a form where a logged-in user can log/ record a new album or song with review and score
-* POST /records
+This page displays a form where a logged-in user can review a new album or song 
+* POST /reviews
 
-## /records/:id
-`Record detail page`
-this page displays an individual Record with its full review details. Logged-in users can react to it. If the logged-in user owns the Record, they can edit or delete it.
-* GET /records/:id
-* DELETE /records/:id
-* PATCH /records/:id
-* POST /records/:id/reactions
-* DELETE /records/:id/reactions
+## /reviews/:id
+`Review detail page`
+this page displays an individual Record with its full review details. Logged-in users can react to it. If the logged-in user owns the Review, they can edit or delete it.
+* GET /reviews/:id
+* DELETE /reviews/:id
+* PATCH /reviews/:id
+* POST /reviews/:id/reactions
+* DELETE /reviews/:id/reactions
 
 ## /users/:id
 `User profile page`
@@ -53,5 +53,5 @@ This page displays the details of a song list/ mix, like the name, description a
 * PATCH /mixes/:id
 * DELETE /mixes/:id
 * POST /mixes/:id/song
-* DELETE /mixes/:id/records/:songid
+* DELETE /mixes/:id/reviews/:songid
 
