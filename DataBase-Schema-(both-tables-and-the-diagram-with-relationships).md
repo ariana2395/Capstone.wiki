@@ -82,4 +82,4 @@
 
 
 
-<img width="1191" height="962" alt="SongScribed (2)" src="https://github.com/user-attachments/assets/193bf878-1b3c-4783-a31a-1532731a9399" />
+<img width="1191" height="662" alt="SongScribed (2)" src="https://github.com/user-attachments/assets/193bf878-1b3c-4783-a31a-1532731a9399" />
