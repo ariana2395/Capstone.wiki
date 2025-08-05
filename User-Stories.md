@@ -39,21 +39,22 @@
       * So that I can easily log out to keep my information secure.
 
 # Reviews
-## Create 
+###Create 
 * As a logged in user, 
-## Review
-## Update
-## Delete
-
-Mixes
-Create 
 Review
 Update
 Delete
 
-Reactions
-Add
-Delete
+# Mixes
+### Create 
+### Review
+### Update
+### Delete
 
-Following
-Unfollowing
+# Reactions
+### Add
+### Delete
+
+# Followers
+### Following
+### Unfollowing
