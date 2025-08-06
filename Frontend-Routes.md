@@ -1,27 +1,21 @@
 # User Facing Routes
-## /login
-`Log in page`
-displays log in form
+Log in page
 * GET /login
 * POST /login
 
-## /signup
-`Sign up page`
-displays sign up form
+Sign up page
 * GET /signup
 * POST /signup
 
 ## /
-This page displays the ten most recent Reviews (album or song logs). If the logged-in user owns the Review, they can edit or delete it
+This page displays the ten most recent Reviews (album or song reviews). If the logged-in user owns the Review, they can edit or delete it
 
 * GET /
 * POST /reviews/:id/reactions
 * DELETE /reviews/:id/reactions
-* POST /reviews/:id/reposts
-* DELETE /reviews/:id/reposts
 
 ## /reviews/new
-`New Record page`
+`New Review page`
 This page displays a form where a logged-in user can review a new album or song 
 * POST /reviews
 
