@@ -7,11 +7,6 @@ Sign up page
 * GET /signup
 * POST /signup
 
-## /
-This page displays the ten most recent Reviews (album or song reviews). 
-
-* GET /
-
 
 ## /reviews/new
 `New Review page`
