@@ -380,7 +380,7 @@ Request:
 Method: GET
 
 
-Route path: /api/mixes/current
+Route path: /api/mixes/userId
 
 
 
