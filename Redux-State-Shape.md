@@ -24,11 +24,7 @@ Redux State Shape
 
           userId: 1
 
-          title: "Sad Disco",
-
-          artist: "flipturn",
-
-          type: "song",
+          spotify_uri: "spotify:track:0BU7UCDxV2AxK11swhJ9aJ"
 
           rating: 5,
 
@@ -39,9 +35,7 @@ Redux State Shape
        2: {
           id: 2,
           userId: 2
-          title: "End of Summer",
-          artist: "Tame Impala",
-          type: "song",
+          spotify_uri: "spotify:track:1Iw5iLfAwDvS6frI82gMoV"
           rating: 4,
           review: "its very different from his usual stuff but surprisingly I like it",
           image_url: "image_url"
