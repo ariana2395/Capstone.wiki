@@ -1,22 +1,39 @@
 Redux State Shape
 
  {
+
     users: {
+
        1: {
+
           id: 1,
+
           username: "Demo",
+
           email: "demo@aa.io"
+
        },
+
     },
+
     reviews: {
+
        1: {
+
           id: 1,
+
           userId: 1
+
           title: "Sad Disco",
+
           artist: "flipturn",
+
           type: "song",
+
           rating: 5,
+
           review: "best song of the year",
+
           image_url: "image_url"
        },
        2: {
