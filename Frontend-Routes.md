@@ -8,11 +8,10 @@ Sign up page
 * POST /signup
 
 ## /
-This page displays the ten most recent Reviews (album or song reviews). If the logged-in user owns the Review, they can edit or delete it
+This page displays the ten most recent Reviews (album or song reviews). 
 
 * GET /
-* POST /reviews/:id/reactions
-* DELETE /reviews/:id/reactions
+
 
 ## /reviews/new
 `New Review page`
