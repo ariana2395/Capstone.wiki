@@ -30,7 +30,6 @@ Redux State Shape
 
           review: "best song of the year",
 
-          image_url: "image_url"
        },
        2: {
           id: 2,
@@ -38,7 +37,6 @@ Redux State Shape
           spotify_uri: "spotify:track:1Iw5iLfAwDvS6frI82gMoV"
           rating: 4,
           review: "its very different from his usual stuff but surprisingly I like it",
-          image_url: "image_url"
        },
     },
     mixes: {
@@ -47,14 +45,16 @@ Redux State Shape
           userId: 1,
           title: "Back In My Day",
           description: "Classics and Oldies",
-          spotifyUris: ["spotify:track:6rqhFgbbKwnb9MLmUQDhG6", "spotify:track:3TO7bbrUKrOSPGRTB5MeCz"]
+          spotifyUris: ["spotify:track:6rqhFgbbKwnb9MLmUQDhG6", "spotify:track:3TO7bbrUKrOSPGRTB5MeCz"],
+          image_url: "image_url"
        },
        2: {
           id: 2,
           userId: 2,
            title: "musicals",
            description: "movie and shows tunes",
-           spotifyUris: ["spotify:track:7DZdbvYVYF3JSxnS81au7u", "spotify:track:2MfEQfjPh7upzVnX5Ziyj9"]
+           spotifyUris: ["spotify:track:7DZdbvYVYF3JSxnS81au7u", "spotify:track:2MfEQfjPh7upzVnX5Ziyj9"],
+           image_url: "image_url"
        },
        reactions: {
        1: {
