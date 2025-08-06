@@ -1,55 +1,50 @@
-Authentication  
-A user can sign up, log in, or restore their session.
+# Authentication  
+A user can sign up, log in, or restore their session
 
-- POST /api/session – Log in a user  
-- GET /api/session – Get current user  
-- POST /api/users – Sign up a user  
+`* POST /api/session  `
+`* GET /api/session `
+`* POST /api/users  `
 
----
 
-Mixes  
-A logged-in user may create, update, or delete their own Mixes. Any user can view a Mix’s details or list of Mixes.
 
-- GET /api/mixes – Get all mixes  
-- GET /api/mixes/current – Get current user's mixes  
-- GET /api/mixes/:mixId – Get details of a mix  
-- POST /api/mixes – Create a new mix  
-- PUT /api/mixes/:mixId – Edit a mix  
-- DELETE /api/mixes/:mixId – Delete a mix  
-- POST /api/mixes/:mixId/song – Add a song to a mix  
-- DELETE /api/mixes/:mixId/songs/:songId – Remove a song from a mix  
+# Mixes  
+A logged in user may create, edit or delete Mixes. They can view details of Mixes 
 
----
+`* GET /api/mixes  `
+`* GET /api/mixes/current  `
+`* GET /api/mixes/:mixId `
+`* POST /api/mixes  `
+`* PUT /api/mixes/:mixId`
+`* DELETE /api/mixes/:mixId  `
+`* POST /api/mixes/:mixId/song  `
+`* DELETE /api/mixes/:mixId/songs/:songId `
 
-Reviews  
-A logged-in user can write, edit, or delete reviews of songs. Users can also view reviews or react to them.
 
-- GET /api/users/:userId/reviews – Get all reviews by a user  
-- GET /api/reviews/:reviewId – Get review details  
-- POST /api/reviews – Create a new review  
-- PUT /api/reviews/:reviewId – Edit a review  
-- DELETE /api/reviews/:reviewId – Delete a review  
+# Reviews  
+Logged in user can create, edit and delete song/ album reviews. You can also view review details
 
----
+`* GET /api/users/:userId/reviews`
+`* GET /api/reviews/:reviewId `
+`* POST /api/reviews`
+`* PUT /api/reviews/:reviewId `
+`* DELETE /api/reviews/:reviewId `
 
-Reactions  
-A logged-in user can react to reviews with emoji-based feedback. Reactions are added/removed without redirect.
 
-- POST /api/reactions – Add a reaction to a review  
-- DELETE /api/reactions/:reactionId – Remove a reaction  
+# Reactions  
+A logged-in user can react to reviews without causing refresh/redirect
 
----
+`* POST /api/reactions`
+`* DELETE /api/reactions/:reactionId `
 
-Follows  
-Logged-in users can follow or unfollow other users.
 
-- POST /api/follows – Follow a user  
-- DELETE /api/follows/:followId – Unfollow a user  
+# Follows  
+Logged in users can follow or unfollow other users
 
----
+`* POST /api/follows`
+`* DELETE /api/follows/:followId  `
 
-Images  
-A logged-in user may remove images from their own Mixes or Reviews.
+# Images  
+Logged in users may delete review and mix images
 
-- DELETE /api/mixes/:mixId/images – Delete a mix image  
-- DELETE /api/reviews/:reviewId/images – Delete a review image  
+`* DELETE /api/mixes/:mixId/images `
+`* DELETE /api/reviews/:reviewId/images `
