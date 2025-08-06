@@ -1,99 +1,51 @@
 # User Stories
 
+# Signup
+I am able to input my information into a sign up form, if I input invalid information I will get errors telling me what to correct. If I fill it out completely, I will be logged in
+
+# Login
+I can input my email and password to access the site. If I input invalid information, the site should inform me of what validations are incorrect. It should log me in once I input correct credentials
+
+# Demo User
+In the same area where I would find the log in or sign up options, I should find a Demo User button that will allow me to log in as a registers user so that I can test the sites functionality without having to log in
+
+# Log Out
+While on any page I should be able to quickly access a log out button that will log me out as a registered user
+
 # Reviews
+* As a logged out user, I am able to still view reviews for songs and albums created by other users. 
+* As a logged in user, I am able to create a new review using a review form. The form should allow for the user to search for the song/ album they are reviewing. They can then add their rating and a short optional review. 
+* While logged in I am able to click an edit button that allows me to make changes to my own reviews only, like change the rating
+* Logged in users are able to delete reviews they own
 
-### Create 
-* As a logged in user, I am able to search a song/ album and post a review for it. 
-
-### View
-* I am able to view recently added reviews whether I am logged in or out
-
-### Update
-* As a logged in user I am able to click an Edit button and update my previously posted review
-
-### Delete
-* AS a logged in user I am able to delete my reviews
-
-***
-
-* PATCH /reviews/:id
-* GET /reviews/:id
-* DELETE /reviews/:id
-* POST /reviews
+> * PATCH /reviews/:id
+> * GET /reviews/:id
+> * DELETE /reviews/:id
+> * POST /reviews
 
 
 # Mixes
-### Create 
-* As a logged in user, I am able to create a new "mix"/ playlist 
-### View
-* You should be able to view user created mixes regardless of being logged in or out
-### Update
-* As a logged in user I am able to click an edit button and make changes to mixes I created
-### Delete
-* Logged in users are able to delete a mix created by them
+* Logged out users are able to browse and view mixes created by other users
+* Logged in users are able to create their own Mixes using a form that allows them to search for songs to add, add a title and description to the Mix
+* While logged in I am able to click on an Edit button to make changes like removing or adding songs, changing title or description to Mixes I previously made
+* I can delete my Mixes while logged in
 
-***
-* GET /mixes/:id
-* PATCH /mixes/:id
-* DELETE /mixes/:id
-* POST /mixes
+> * GET /mixes/:id
+> * PATCH /mixes/:id
+> * DELETE /mixes/:id
+> * POST /mixes
 
 
 # Reactions
-### Add
-* Logged in users are able to add reaction to reviews posted by other users
-### Delete
-* Logged in users are able to remove a reaction they previously posted to another users review
+As a logged in user only I am able to add a reaction to reviews added by other users, there is a selection of reactions the user can choose from such as like, love, dislike, etc
+I can also remove a reaction I already posted
 
-***
-* POST /reviews/:id/reactions
-* DELETE /reviews/:id/reactions
+> * POST /reviews/:id/reactions
+> * DELETE /reviews/:id/reactions
 
 # Followers
-### Following
-* Logged in are able to follow other users
-### Unfollowing
-* Logged in users are able to unfollow users they previously followed
+When I am logged in, the follow button will appear next to users I dont already follow. If i am not logged in the button will not appear. If I already follow the user the button will instead say unfollow
 
-***
-* POST /follows:id
-* DELETE /follows/:id
-
-## Users
-
-### Sign Up
-
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
-
-### Log in
-
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
-
-### Demo User
-
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
-
-### Log Out
-
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+> * POST /follows:id
+> * DELETE /follows/:id
 
