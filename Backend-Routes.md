@@ -450,33 +450,20 @@ Body:
       "createdAt": "2025-06-19 20:39:36",
 
       "updatedAt": "2025-06-19 20:39:36"
-
-    "reviews": [
-
+"songs": [
     {
-
-      "id": 10,
-
-      "title": "Song",
-
-      "artist": "artist",
-
-      "type": "song",
-
-      "imageUrl": "song-cover.jpg"
-
+      "id": 1,
+      "spotify_uri": "spotify_uri link",    
+    },
+    {
+      "id": 2,
+      "spotify_uri": "spotify_uri link"
     }
-
   ],
-
   "user": {
-
     "id": 1,
-
     "username": "ariana23"
-
   }
-
 }
 
 
