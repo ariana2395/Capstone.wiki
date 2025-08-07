@@ -18,7 +18,7 @@ While on any page I should be able to quickly access a log out button that will 
 * While logged in I am able to click an edit button that allows me to make changes to my own reviews only, like change the rating
 * Logged in users are able to delete reviews they own
 
-> * PATCH /reviews/:id
+> * PUT /reviews/:id
 > * GET /reviews/:id
 > * DELETE /reviews/:id
 > * POST /reviews
@@ -31,7 +31,7 @@ While on any page I should be able to quickly access a log out button that will 
 * I can delete my Mixes while logged in
 
 > * GET /mixes/:id
-> * PATCH /mixes/:id
+> * PUT /mixes/:id
 > * DELETE /mixes/:id
 > * POST /mixes
 
