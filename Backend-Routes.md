@@ -704,6 +704,8 @@ Body:
       "id": 1,
 
       "userId": 1,
+  
+      "spotify_uri": "spotify_uri link"
 
       "rating": 5,
 
@@ -758,6 +760,8 @@ Body:
   "id": 1,
 
   "userId": 1,
+ 
+  "spotify_uri": "spotify_uri link"
 
   "rating": 5,
 
@@ -888,6 +892,8 @@ Body:
 
 {
 
+  "spotify_uri": "spotify_uri link"
+
   "rating": 5,
 
   "review": "Its been months and Im still listening to this daily",
@@ -910,6 +916,8 @@ Body:
   "id": 1,
 
   "userId": 1,
+
+  "spotify_uri": "spotify_uri link"
 
   "rating": 5,
 
