@@ -11,16 +11,16 @@
 | updated_at      | datetime  |                           |
 
 
-### `Songs`
+### `Mix Songs`
 | column name | data type | details                             |
 |-------------|-----------|-------------------------------------|
 | id          | integer   | not null, primary key               |
-| title       | string    | not null                            |
-| artist      | string    | not null                            |
-| type        | string    | not null, values: 'album', 'song'   |
-| image_url   | string    |                                     |
+| mix_id      | integer   | not null                            |
+| spotify_uri | varchar   | not null                            |
 | created_at  | datetime  |                                     |
 | updated_at  | datetime  |                                     |
+`* mix_id references mixes table`
+ 
 
 ### `Reviews`
 | column name | data type | details                             |
@@ -43,14 +43,12 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id     | integer   | not null, foreign key     |
-| song_id     | integer   | not null, foreign key               |
 | title       | string    | not null                  |
 | description | text      |                           |
 | created_at  | datetime  |                           |
 | updated_at  | datetime  |                           |
 
 `* user_id references users table`
-`* song_id references songs table`
 
 
 ### `Follows`
