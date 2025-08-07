@@ -27,7 +27,7 @@
 |-------------|-----------|-------------------------------------|
 | id          | integer   | not null, primary key               |
 | user_id     | integer   | not null, foreign key               |
-| song_id     | integer   | not null, foreign key               |
+| spotify_uri | varchar   | not null, foreign key               |
 | rating      | integer   | scale 1–10                          |
 | review      | text      |                                     |
 | created_at  | datetime  |                                     |
